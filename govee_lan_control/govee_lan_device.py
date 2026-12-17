@@ -104,14 +104,14 @@ class GoveeLanDevice:
                                 "g": 255, # 0-255
                                 "b": 255  # 0-255
                             },
-                            "colorTmeInKelvin": 7200 # 2700-9000
+                            "colorTemInKelvin": 7200 # 2700-9000
                         }
                     }
                 }
         payload['msg']['data']['color']['r'] = R
         payload['msg']['data']['color']['g'] = G
         payload['msg']['data']['color']['b'] = B
-        payload['msg']['data']['colorTmeInKelvin'] = temp
+        payload['msg']['data']['colorTemInKelvin'] = temp
         print(f"Setting color to {R}, {G}, {B}, {temp}...")
         udp.send_udp_packet(self.ip, DEVICE_CONTROL_PORT, payload)
 
